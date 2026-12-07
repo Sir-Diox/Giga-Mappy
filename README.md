@@ -1,8 +1,8 @@
 # Giga Mappy
 
-**Giga Mappy** is a modern, heavily upgraded fork of **Mappy 1.5** — the classic map editor for **Total Annihilation** (`.tnt`, `.ota`, `.hpi`, `.ufo`, `.ccx`).
+**Giga Mappy** is a heavily upgraded fork of **Mappy 1.5** — the classic map editor for **Total Annihilation** (`.tnt`, `.ota`, `.hpi`, `.ufo`, `.ccx`).
 
-It preserves **100% backward compatibility** with Total Annihilation and existing Mappy projects while bringing Photoshop-style navigation, sub-tile & pixel precision, multi-tab editing, a Feature Paint Brush, a built-in Custom Feature Creator, and dozens of quality-of-life improvements — all with **full Undo/Redo support**.
+Giga Mappy brings Photoshop-style navigation, sub-tile & pixel precision, multi-tab editing, a Feature Paint Brush, a built-in Custom Feature Creator, and dozens of quality-of-life improvements.
 
 > Portable Windows app — no installation required. Just extract `Giga-Mappy-v1.0.zip` and run `Giga Mappy.exe`.
 
