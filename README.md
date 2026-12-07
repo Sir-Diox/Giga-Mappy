@@ -10,7 +10,7 @@ Giga Mappy brings Photoshop-style navigation, sub-tile & pixel precision, multi-
 
 ## ✨ What's New in Giga Mappy v1.0
 
-### 🧭 Navigation & Modern Workspace
+### 🧭 Navigation & well-thought-out Workspace
 - **Smooth Zoom & Pan** — zoom smoothly toward the cursor (`Ctrl + Scroll`, `Ctrl + +` / `Ctrl + -`), Fit Map to Window (`Ctrl + 0`), Reset to 100% (`Ctrl + 1`), Zoom to Selection (`Shift + 2`), and pan freely with `Space + LMB` or Middle Mouse Button.
 - **Multi-Tab Editing** — open and work on multiple maps simultaneously (`Ctrl + Tab`), with independent sidebar mode, tool, and overlay states per tab.
 - **UI Scaling** — crisp interface with configurable scaling (100%–150%) for high-DPI monitors.
